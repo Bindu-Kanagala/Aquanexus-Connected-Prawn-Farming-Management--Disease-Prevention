@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+farm_records.csv
+.venv/
+venv/
