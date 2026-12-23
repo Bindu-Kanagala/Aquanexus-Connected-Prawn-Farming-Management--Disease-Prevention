@@ -1,5 +1,8 @@
 __pycache__/
 *.pyc
-farm_records.csv
-.venv/
+.env
 venv/
+.venv/
+.idea/
+.vscode/
+.DS_Store
