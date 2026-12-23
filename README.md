@@ -1,34 +1,38 @@
 # AquaNexus – Connected Prawn Farming Management and Disease Prevention
 
-## Project overview
-AquaNexus is a beginner-friendly Python project for recording prawn-farm water quality and pond details. It checks entered values against simple recommended operating ranges and displays warning messages when readings may need attention.
+## Project Description
+AquaNexus is a smart prawn farming management system designed to monitor water quality, manage farming conditions, and help prevent diseases.
 
-**Important:** This is an educational rule-based monitoring demo. It does not diagnose disease or replace advice from an aquaculture specialist.
+It helps farmers identify unsuitable water conditions and maintain a healthy environment for prawns.
 
 ## Features
-- Record pond ID, date, temperature, pH, dissolved oxygen and ammonia.
-- Check water-quality readings and show alerts.
-- Save farm readings to a CSV file.
-- View previously saved readings.
+- Water quality monitoring
+- pH level checking
+- Temperature monitoring
+- Dissolved oxygen monitoring
+- Salinity monitoring
+- Water condition alerts
+- Sample farming data management
 
-## Technologies
-Python, Pandas, CSV.
+## Technologies Used
+- Python
+- CSV
+- Data Analysis
 
-## Project files
-- `app.py` – main application
-- `water_quality.py` – water-quality checks and alert logic
-- `sample_data.csv` – example pond readings
-- `requirements.txt` – required Python package
+## Project Files
+- app.py – Main application
+- water_quality.py – Water quality checking
+- sample_data.csv – Sample farming data
+- requirements.txt – Required libraries
 
-## How to run
-1. Install Python 3.
-2. Open a terminal in this project folder.
-3. Install dependencies:
-   `pip install -r requirements.txt`
-4. Run:
-   `python app.py`
+## Installation
 
-Follow the prompts to enter a pond reading. Records are saved in `farm_records.csv`.
+1. Clone the repository.
+2. Install Python.
+3. Open the project folder.
+4. Run the application.
 
-## Project contribution
-Use only the contribution description that matches your actual work. For a team project, mention the modules you personally worked on.
+## Run the Project
+
+```bash
+python app.py
