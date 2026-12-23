@@ -1,3 +1,6 @@
-date,pond_id,temperature_c,ph,dissolved_oxygen_mg_l,ammonia_mg_l
-2026-12-20,Pond-1,29,8.0,6.2,0.04
-2026-12-20,Pond-2,33,8.7,4.2,0.15
+Farm_ID,pH,Temperature,Oxygen,Salinity
+F001,8.0,28,6.5,15
+F002,6.8,30,4.0,12
+F003,8.2,29,7.0,18
+F004,9.0,34,3.5,28
+F005,7.8,27,6.0,20
