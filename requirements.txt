@@ -1,1 +1,2 @@
-pandas>=2.0.0
+# No external Python libraries required.
+# Uses Python built-in csv module.
